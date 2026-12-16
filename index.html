@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dynamic Script — сценарии, которые досматривают</title>
+  <meta name="description" content="Бесплатный анализатор удержания сценариев для YouTube, Shorts, TikTok, Reels, подкастов и рекламы." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎬</text></svg>" />
+  <link rel="stylesheet" href="web/style.css" />
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo">🎬</span>
+      <div>
+        <h1>Dynamic Script</h1>
+        <p>Пиши сценарии, которые досматривают до конца</p>
+      </div>
+    </div>
+    <a class="gh" href="https://github.com/feskasik6636gf/dynamic-script" target="_blank" rel="noopener">⭐ GitHub</a>
+  </header>
+
+  <nav class="platforms" id="platforms" role="tablist" aria-label="Площадка"></nav>
+
+  <section class="platform-info" id="platform-info"></section>
+
+  <nav class="views" role="tablist" aria-label="Раздел">
+    <button class="view active" data-view="analyze" role="tab">📊 Анализ</button>
+    <button class="view" data-view="structure" role="tab">🧱 Структура</button>
+    <button class="view" data-view="hooks" role="tab">🪝 Хуки</button>
+    <button class="view" data-view="tips" role="tab">💡 Советы</button>
+  </nav>
+
+  <main>
+    <section class="panel active" id="view-analyze">
+      <div class="grid">
+        <div class="editor">
+          <div class="editor-head">
+            <label for="script">Твой сценарий</label>
+            <div class="editor-actions">
+              <button id="sample" class="ghost">Пример</button>
+              <button id="clear" class="ghost">Очистить</button>
+            </div>
+          </div>
+          <textarea id="script" spellcheck="true" placeholder="Вставь сюда текст сценария — анализ появится сразу…"></textarea>
+          <div class="legend">
+            <span class="m-long">длинная фраза</span>
+            <span class="m-filler">паразит</span>
+            <span class="m-repeat">повтор</span>
+            <span class="m-loop">петля</span>
+            <span class="m-cta">призыв</span>
+          </div>
+          <div id="highlight" class="highlight" aria-label="Текст с подсветкой"></div>
+        </div>
+
+        <div class="report" id="report"></div>
+      </div>
+    </section>
+
+    <section class="panel" id="view-structure"></section>
+    <section class="panel" id="view-hooks"></section>
+    <section class="panel" id="view-tips"></section>
+  </main>
+
+  <footer>
+    Работает прямо в браузере — текст никуда не отправляется. Открытый код, лицензия MIT.
+  </footer>
+
+  <script type="module" src="web/app.js"></script>
+</body>
+</html>
