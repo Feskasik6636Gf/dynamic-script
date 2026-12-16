@@ -1,0 +1,14 @@
+{
+  "name": "dynamic-script",
+  "version": "1.0.0",
+  "description": "Анализатор удержания сценариев для YouTube, Shorts, TikTok, Reels, подкастов и рекламы",
+  "type": "module",
+  "bin": { "dynscript": "cli/dynscript.js" },
+  "scripts": {
+    "test": "node --test",
+    "start": "npx --yes serve -l 3000 ."
+  },
+  "keywords": ["script", "youtube", "tiktok", "reels", "retention", "hook", "сценарий"],
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
